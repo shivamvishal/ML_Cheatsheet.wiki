@@ -1,4 +1,3 @@
-# Pandas
 Data analysis library
 
 ```python
