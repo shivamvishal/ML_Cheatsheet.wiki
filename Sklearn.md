@@ -16,8 +16,8 @@ model definition
 ```python
 from sklearn.tree import DecisionTreeRegressor
 
-model = DecisionTreeRegressor(random_state=1) # defining model
-model.fit(train_X, train_y)                                # fitting/training model
+model = DecisionTreeRegressor(random_state=1)     # defining model
+model.fit(train_X, train_y)                       # fitting/training model
 predictions = model.predict(val_X)                # prediction
 ```
 
